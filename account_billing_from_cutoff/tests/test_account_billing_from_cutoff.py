@@ -4,10 +4,11 @@
 from datetime import date
 
 from odoo import Command
-from odoo.tests.common import TransactionCase
+
+from odoo.addons.base.tests.common import BaseCommon
 
 
-class TestBillingFromCutoff(TransactionCase):
+class TestBillingFromCutoff(BaseCommon):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -22,7 +23,7 @@ class TestBillingFromCutoff(TransactionCase):
         cls.payment_term.line_ids.write(
             {"has_cutoff_day": True, "months": 1, "cutoff_day": 20}
         )
-        cls.product = cls.env.ref("product.product_product_4")
+        cls.product = cls.env["product.product"].create({"name": "Test Product"})
         cls.currency_eur = cls.env.ref("base.EUR")
         cls.currency_eur.active = True
         cls.currency_usd = cls.env.ref("base.USD")
