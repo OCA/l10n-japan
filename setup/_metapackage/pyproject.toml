@@ -1,6 +1,6 @@
 [project]
 name = "odoo-addons-oca-l10n-japan"
-version = "19.0.20261006.0"
+version = "19.0.20261212.0"
 dependencies = [
     "odoo-addon-account_payment_term_cutoff_day==19.0.*",
     "odoo-addon-l10n_jp_address_layout==19.0.*",
@@ -10,6 +10,7 @@ dependencies = [
     "odoo-addon-l10n_jp_kana_partner_name==19.0.*",
     "odoo-addon-l10n_jp_kana_product_name==19.0.*",
     "odoo-addon-l10n_jp_partner_title_qweb==19.0.*",
+    "odoo-addon-l10n_jp_partner_zip==19.0.*",
     "odoo-addon-l10n_jp_summary_invoice==19.0.*",
     "odoo-addon-l10n_jp_summary_invoice_carryover==19.0.*",
     "odoo-addon-report_alternative_layout==19.0.*",
